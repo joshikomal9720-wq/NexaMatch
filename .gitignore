@@ -1,7 +1,7 @@
-
 .venv/
 __pycache__/
 *.py[cod]
-.streamlit/secrets.toml
 .env
-.vscode/
+.env.*
+!.env.example
+training/nexamatch_minilm_experiment/

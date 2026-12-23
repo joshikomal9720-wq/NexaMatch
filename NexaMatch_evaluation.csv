@@ -1,0 +1,715 @@
+﻿pair_id,resume_text_anonymized,job_description,human_match_score_0_to_1,reason_for_score,reviewer_notes
+EVAL-001,"Junior Data Analyst
+
+**Education:** Bachelor's in Computer Applications.
+
+**Skills:** Python, SQL, Excel, Power BI, Pandas, NumPy, data cleaning, exploratory data analysis, statistics, and data visualization.
+
+**Projects:**
+- Analyzed a sales dataset using Python and Pandas.
+- Created Power BI dashboards to visualize sales trends.
+- Used SQL queries to filter and summarize data.
+
+**Experience:** Academic projects only. No professional work experience.","Junior Data Analyst
+
+**Responsibilities:**
+- Analyze datasets and identify trends.
+- Prepare reports and dashboards.
+- Use SQL and Excel to retrieve and organize data.
+- Communicate findings to business teams.
+
+**Requirements:**
+- Bachelor's degree in Computer Science, Statistics, or a related field.
+- Knowledge of Python, SQL, and Excel.
+- Experience with Power BI or Tableau.
+- 1–2 years of professional data analysis experience.
+- Good communication and problem-solving skills.",0.65,"Good technical skill match and relevant educational background. The candidate demonstrates Python, SQL, Excel, Power BI, and data analysis through academic projects. However, the resume does not demonstrate the required 1–2 years of professional experience.",Professional experience requirement not evidenced; practical experience is limited to academic projects.
+EVAL-002,"Python Developer Intern
+
+Education: Bachelor of Computer Applications.
+
+Skills: Python, Flask, Django, SQL, MySQL, Git, REST APIs, object-oriented programming, debugging, and HTML/CSS.
+
+Projects:
+- Developed a student management web application using Python and Flask.
+- Created REST APIs to manage student records.
+- Connected the application to a MySQL database.
+- Used Git for version control.
+
+Experience: Completed a 3-month academic internship involving Python development. No full-time professional experience.","Python Developer Intern
+
+Responsibilities:
+- Develop and maintain backend applications using Python.
+- Build and integrate REST APIs.
+- Work with relational databases such as MySQL or PostgreSQL.
+- Debug code and write basic unit tests.
+- Collaborate with frontend developers.
+
+Requirements:
+- Bachelor's degree in Computer Science or a related field.
+- Strong knowledge of Python and object-oriented programming.
+- Experience with Flask or Django.
+- Understanding of REST APIs, SQL, and Git.
+- At least 1 year of professional Python development experience.",0.75,"The candidate has a relevant BCA degree and demonstrates Python, Flask, Django, SQL, MySQL, REST APIs, and Git skills through an academic project and a three-month internship. However, the resume does not establish the required one year of professional Python development experience.","Relevant internship experience is present, but its duration is only three months. Professional experience requirement is not fully met."
+EVAL-003,"Machine Learning Intern
+
+Education: Bachelor of Computer Applications; currently pursuing a Master of Computer Applications.
+
+Skills: Python, NumPy, Pandas, Scikit-learn, machine learning, data preprocessing, feature engineering, model evaluation, statistics, and data visualization.
+
+Projects:
+- Built a machine learning classification model using Scikit-learn.
+- Cleaned and preprocessed datasets using Pandas and NumPy.
+- Evaluated model performance using accuracy, precision, and recall.
+- Performed exploratory data analysis and visualized patterns.
+
+Experience: Academic projects only. No professional machine learning experience.","Machine Learning Intern
+
+Responsibilities:
+- Prepare and preprocess datasets for machine learning tasks.
+- Develop and train basic machine learning models.
+- Evaluate models using appropriate performance metrics.
+- Perform feature engineering and exploratory data analysis.
+- Document experiments and communicate findings.
+
+Requirements:
+- Bachelor's or Master's degree in Computer Science, Data Science, or a related field.
+- Strong Python programming skills.
+- Knowledge of NumPy, Pandas, and Scikit-learn.
+- Understanding of machine learning algorithms and model evaluation.
+- Experience with TensorFlow or PyTorch is preferred.
+- Previous machine learning internship experience is an advantage.",0.9,"The candidate has a strong educational background and demonstrates the required Python, NumPy, Pandas, Scikit-learn, machine learning, data preprocessing, feature engineering, and model evaluation skills through academic projects. The candidate meets most technical and educational requirements, but has no professional machine learning internship experience.","Strong academic and project-based alignment. No professional ML internship experience is demonstrated, but previous internship experience is listed as an advantage rather than a strict requirement."
+EVAL-004,"Frontend Developer
+
+Education: Bachelor of Computer Applications.
+
+Skills: HTML, CSS, JavaScript, React, responsive web design, Git, REST APIs, UI development, and browser debugging.
+
+Projects:
+- Developed a responsive portfolio website using HTML, CSS, and JavaScript.
+- Built a React-based task management application.
+- Integrated REST APIs to display dynamic data.
+- Used Git and GitHub to manage project code.
+
+Experience: Academic projects only. No professional frontend development experience.","Frontend Developer
+
+Responsibilities:
+- Develop responsive and interactive web interfaces.
+- Build reusable UI components using React.
+- Integrate REST APIs with frontend applications.
+- Ensure cross-browser compatibility and accessibility.
+- Collaborate with designers and backend developers.
+
+Requirements:
+- Bachelor's degree in Computer Science or a related field.
+- Strong knowledge of HTML, CSS, and JavaScript.
+- Hands-on experience with React.
+- Understanding of REST APIs and Git.
+- Knowledge of responsive design and browser debugging.
+- At least 1 year of professional frontend development experience.",0.9,"The candidate meets the educational and technical requirements, demonstrating HTML, CSS, JavaScript, React, responsive web design, REST API integration, and Git through academic projects. However, the resume does not demonstrate the required one year of professional frontend development experience.",Strong technical alignment through academic projects. Professional frontend development experience is not evidenced.
+EVAL-005,"Database Developer
+
+Education: Bachelor of Computer Applications.
+
+Skills: SQL, MySQL, PostgreSQL, database design, normalization, indexing, query optimization, stored procedures, and database management.
+
+Projects:
+- Designed a relational database for a college management system.
+- Created tables with primary and foreign key constraints.
+- Wrote SQL queries using joins, subqueries, and aggregate functions.
+- Practiced database normalization and query optimization.
+
+Experience: Academic projects only. No professional database development experience.","Database Developer
+
+Responsibilities:
+- Design, develop, and maintain relational databases.
+- Write and optimize complex SQL queries.
+- Implement database normalization and indexing.
+- Create and maintain stored procedures.
+- Monitor database performance and ensure data integrity.
+- Troubleshoot database-related issues.
+
+Requirements:
+- Bachelor's degree in Computer Science, Information Technology, or a related field.
+- Strong knowledge of SQL and relational database concepts.
+- Experience with MySQL or PostgreSQL.
+- Understanding of database design, normalization, and indexing.
+- Knowledge of query optimization and stored procedures.
+- At least 1 year of professional database development experience.",0.85,"The candidate has a relevant BCA degree and demonstrates SQL, MySQL, PostgreSQL, database design, normalization, indexing, and query writing through academic projects. Most technical requirements are supported, but the resume does not demonstrate the required one year of professional database development experience.",Strong database knowledge demonstrated through academic projects. Professional database development experience is not evidenced.
+EVAL-006,"Cybersecurity Analyst
+
+Education: Bachelor of Computer Applications.
+
+Skills: Computer networking, Linux, network security, log analysis, vulnerability assessment, security monitoring, incident response, and basic Python scripting.
+
+Projects:
+- Analyzed network traffic using Wireshark in an academic lab.
+- Practiced Linux command-line operations.
+- Studied common network vulnerabilities and security threats.
+- Created a basic Python script to analyze system log files.
+
+Experience: Academic laboratory work only. No professional cybersecurity experience.","Cybersecurity Analyst
+
+Responsibilities:
+- Monitor security alerts and investigate suspicious activities.
+- Analyze system and network logs.
+- Identify potential vulnerabilities and security risks.
+- Assist with incident response and security documentation.
+- Support vulnerability assessments and security monitoring.
+
+Requirements:
+- Bachelor's degree in Computer Science, Cybersecurity, or a related field.
+- Understanding of computer networks and Linux.
+- Knowledge of security monitoring and log analysis.
+- Familiarity with vulnerability assessment and incident response.
+- Basic scripting knowledge in Python or Bash.
+- At least 1 year of professional cybersecurity experience.",0.7,"The candidate has a relevant BCA degree and demonstrates knowledge of computer networking, Linux, network security, log analysis, vulnerability assessment, and Python scripting through academic laboratory work and projects. However, the resume does not demonstrate professional cybersecurity experience or practical incident response experience in a workplace.",Relevant foundational cybersecurity knowledge is demonstrated through academic lab work. Professional experience and workplace incident response exposure are not evidenced.
+EVAL-007,"Cloud Support Associate
+
+Education: Bachelor of Computer Applications.
+
+Skills: Linux, computer networking, cloud computing fundamentals, AWS, troubleshooting, monitoring, IAM, and basic Python scripting.
+
+Projects:
+- Deployed a basic website using AWS EC2.
+- Practiced Linux server administration in a virtual environment.
+- Configured basic user access permissions.
+- Monitored server performance and practiced troubleshooting common issues.
+
+Experience: Academic projects and cloud laboratory practice only. No professional cloud support experience.","Cloud Support Associate
+
+Responsibilities:
+- Monitor cloud infrastructure and troubleshoot service issues.
+- Manage basic cloud resources and access permissions.
+- Investigate system errors and performance problems.
+- Support users with cloud-related technical issues.
+- Maintain technical documentation and support records.
+
+Requirements:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- Understanding of Linux and computer networking.
+- Knowledge of cloud platforms such as AWS or Azure.
+- Familiarity with IAM and cloud monitoring.
+- Basic scripting knowledge using Python or Bash.
+- At least 1 year of professional cloud support experience.",0.75,"The candidate has a relevant BCA degree and demonstrates Linux, networking, AWS, cloud fundamentals, IAM, monitoring, and troubleshooting through academic projects. The resume supports most technical requirements, but does not demonstrate the required one year of professional cloud support experience.",Relevant cloud knowledge demonstrated through academic projects and laboratory practice. Professional cloud support experience is not evidenced.
+EVAL-008,"UI/UX Designer
+
+Education: Bachelor of Computer Applications.
+
+Skills: Figma, wireframing, prototyping, user research, usability testing, interaction design, design systems, and visual design.
+
+Projects:
+- Designed a mobile application prototype using Figma.
+- Created wireframes and interactive prototypes for a food delivery application.
+- Conducted basic usability testing with student participants.
+- Improved screen layouts based on user feedback.
+
+Experience: Academic projects only. No professional UI/UX design experience.","UI/UX Designer
+
+Responsibilities:
+- Create user-friendly interfaces for web and mobile applications.
+- Develop wireframes, prototypes, and design layouts.
+- Conduct user research and usability testing.
+- Improve user experiences based on feedback.
+- Collaborate with developers and product teams.
+
+Requirements:
+- Bachelor's degree in Design, Computer Science, or a related field.
+- Knowledge of Figma or similar design tools.
+- Understanding of wireframing and prototyping.
+- Knowledge of user research and usability testing.
+- Understanding of interaction design and design systems.
+- At least 1 year of professional UI/UX design experience.",0.85,"The candidate demonstrates Figma, wireframing, prototyping, user research, usability testing, and interaction design through academic projects. The candidate meets most technical requirements, but the resume does not demonstrate the required one year of professional UI/UX design experience.",Strong design skills demonstrated through academic projects. Professional UI/UX design experience is not evidenced.
+EVAL-009,"Digital Marketing Analyst
+
+Education: Bachelor of Business Administration.
+
+Skills: Google Analytics, SEO, Excel, campaign reporting, conversion analysis, A/B testing, data visualization, and digital marketing.
+
+Projects:
+- Analyzed website traffic using Google Analytics.
+- Prepared a digital marketing campaign performance report.
+- Conducted keyword research and basic SEO analysis.
+- Compared campaign conversion rates using spreadsheet data.
+
+Experience: Academic projects only. No professional digital marketing experience.","Digital Marketing Analyst
+
+Responsibilities:
+- Analyze website traffic and digital marketing campaign performance.
+- Monitor SEO performance and keyword rankings.
+- Prepare campaign reports and identify conversion trends.
+- Conduct A/B testing to evaluate marketing strategies.
+- Use analytics tools to support marketing decisions.
+
+Requirements:
+- Bachelor's degree in Marketing, Business Administration, or a related field.
+- Knowledge of Google Analytics and SEO.
+- Proficiency in Excel and campaign reporting.
+- Understanding of conversion analysis and A/B testing.
+- Strong analytical and communication skills.
+- At least 1 year of professional digital marketing experience.",0.9,"The candidate has a relevant BBA degree and demonstrates Google Analytics, SEO, Excel, campaign reporting, conversion analysis, and A/B testing through academic projects. The candidate meets most technical and educational requirements, but the resume does not demonstrate the required one year of professional digital marketing experience.",Strong analytical and digital marketing knowledge demonstrated through academic projects. Professional marketing experience is not evidenced.
+EVAL-010,"HR Operations Associate
+
+Education: Bachelor of Business Administration.
+
+Skills: Microsoft Excel, HR documentation, employee record management, recruitment coordination, onboarding, communication, confidentiality, and organizational skills.
+
+Projects:
+- Maintained student and participant records for a college event.
+- Coordinated event registrations and schedules.
+- Prepared attendance reports using Excel.
+- Managed documentation and communicated with participants.
+
+Experience: Academic and volunteer coordination experience only. No professional HR experience.","HR Operations Associate
+
+Responsibilities:
+- Maintain employee records and HR databases.
+- Coordinate recruitment activities and interview schedules.
+- Support employee onboarding and documentation.
+- Prepare HR reports using Microsoft Excel.
+- Handle confidential employee information.
+- Assist with daily HR administrative activities.
+
+Requirements:
+- Bachelor's degree in Human Resources, Business Administration, or a related field.
+- Proficiency in Microsoft Excel.
+- Knowledge of HR documentation and employee record management.
+- Good communication and organizational skills.
+- Understanding of recruitment and onboarding processes.
+- At least 1 year of professional HR operations experience.",0.65,"The candidate has a relevant BBA degree and demonstrates Microsoft Excel, documentation, record management, coordination, and communication skills through academic and volunteer activities. However, the resume does not demonstrate professional HR operations experience or direct involvement in employee onboarding and recruitment processes.",Transferable administrative and coordination skills are demonstrated. Direct HR work experience and professional employee record management are not evidenced.
+EVAL-011,"Software Quality Assurance Tester
+
+Education: Bachelor of Computer Applications.
+
+Skills: Manual testing, test case design, bug reporting, SDLC, STLC, regression testing, functional testing, SQL, and basic Python.
+
+Projects:
+- Prepared test cases for a student management web application.
+- Performed functional testing of login and registration modules.
+- Identified and documented software defects.
+- Practiced regression testing after application updates.
+- Used SQL queries to verify application data.
+
+Experience: Academic testing projects only. No professional QA experience.","Software Quality Assurance Tester
+
+Responsibilities:
+- Prepare and execute manual test cases.
+- Perform functional, regression, and integration testing.
+- Identify, document, and report software defects.
+- Verify bug fixes and maintain testing documentation.
+- Collaborate with developers to improve software quality.
+
+Requirements:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- Knowledge of SDLC and STLC.
+- Understanding of manual testing and test case design.
+- Familiarity with defect tracking and bug reporting.
+- Basic SQL knowledge.
+- Knowledge of automation testing tools is preferred.
+- At least 1 year of professional software testing experience.",0.85,"The candidate has a relevant BCA degree and demonstrates manual testing, test case design, bug reporting, SDLC, STLC, functional testing, regression testing, and SQL through academic projects. Most technical requirements are supported, but the resume does not demonstrate the preferred automation testing experience or the required one year of professional software testing experience.","Strong foundational software testing knowledge demonstrated through academic projects. Professional QA experience is not evidenced. Automation testing is preferred, not mandatory."
+EVAL-012,"Data Engineer
+
+Education: Bachelor of Technology in Computer Science.
+
+Skills: Python, SQL, ETL pipelines, data warehousing, Apache Spark, Pandas, database management, data modeling, and cloud computing.
+
+Projects:
+- Built an ETL pipeline using Python to extract, clean, and transform data.
+- Designed a relational database for storing structured datasets.
+- Used Pandas to process and analyze large CSV files.
+- Created SQL queries to retrieve and transform data.
+
+Experience: Academic projects only. No professional data engineering experience.","Data Engineer
+
+Responsibilities:
+- Design, build, and maintain data pipelines.
+- Develop ETL processes to extract, transform, and load data.
+- Manage and optimize databases and data warehouses.
+- Process structured and unstructured datasets.
+- Monitor data quality and pipeline performance.
+- Collaborate with analysts and software engineers.
+
+Requirements:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- Strong knowledge of Python and SQL.
+- Understanding of ETL processes and data warehousing.
+- Familiarity with Apache Spark or similar big data tools.
+- Knowledge of data modeling and database management.
+- At least 2 years of professional data engineering experience.",0.7,"The candidate has a relevant BTech degree and demonstrates Python, SQL, ETL processes, data processing, database management, and data modeling through academic projects. However, the resume does not demonstrate professional experience with Apache Spark or the required two years of professional data engineering experience.",Good foundational data engineering knowledge demonstrated through academic projects. Apache Spark experience and professional data engineering experience are not evidenced.
+EVAL-013,"Business Intelligence Analyst
+
+Education: Bachelor of Business Administration.
+
+Skills: SQL, Excel, Power BI, Tableau, data visualization, dashboard development, data analysis, KPI reporting, and business reporting.
+
+Projects:
+- Created an interactive Power BI dashboard to analyze sales performance.
+- Used SQL queries to extract and summarize business data.
+- Designed charts to track revenue, sales, and customer trends.
+- Prepared reports highlighting key performance indicators.
+
+Experience: Academic projects only. No professional business intelligence experience.","Business Intelligence Analyst
+
+Responsibilities:
+- Develop and maintain interactive business intelligence dashboards.
+- Analyze business data and identify trends.
+- Create reports to monitor key performance indicators.
+- Extract and organize data using SQL.
+- Present insights to support business decisions.
+
+Requirements:
+- Bachelor's degree in Business Administration, Computer Science, Statistics, or a related field.
+- Strong knowledge of SQL and Excel.
+- Experience with Power BI or Tableau.
+- Understanding of data visualization and dashboard development.
+- Strong analytical and communication skills.
+- At least 2 years of professional business intelligence experience.",0.9,"The candidate has a relevant BBA degree and demonstrates SQL, Excel, Power BI, Tableau, data visualization, dashboard development, and KPI reporting through academic projects. The candidate meets most technical and educational requirements, but the resume does not demonstrate the required two years of professional business intelligence experience.",Strong technical and analytical alignment demonstrated through academic projects. Professional business intelligence experience is not evidenced.
+EVAL-014,"Mobile App Developer
+
+Education: Bachelor of Computer Applications.
+
+Skills: Java, Kotlin, Android Studio, XML, Firebase, REST APIs, SQLite, Git, and mobile application development.
+
+Projects:
+- Developed a basic Android task management application.
+- Designed mobile interfaces using XML.
+- Integrated Firebase for user authentication and data storage.
+- Connected REST APIs to retrieve application data.
+- Used SQLite for local data storage.
+
+Experience: Academic projects only. No professional mobile application development experience.","Mobile App Developer
+
+Responsibilities:
+- Design, develop, and maintain Android applications.
+- Build user interfaces using XML and modern Android tools.
+- Integrate REST APIs and cloud-based services.
+- Manage local and remote application data.
+- Test applications, identify bugs, and improve performance.
+
+Requirements:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- Knowledge of Java or Kotlin.
+- Familiarity with Android Studio and XML.
+- Understanding of REST APIs and databases such as SQLite or Firebase.
+- Knowledge of Git and mobile application development.
+- At least 1 year of professional Android development experience.",0.9,"The candidate demonstrates Java, Kotlin, Android Studio, XML, Firebase, REST APIs, SQLite, and Git through academic mobile application projects. The candidate meets most technical requirements, but the resume does not demonstrate the required one year of professional Android development experience.",Strong mobile development skills demonstrated through academic projects. Professional Android development experience is not evidenced.
+EVAL-015,"Python Automation Engineer
+
+Education: Bachelor of Technology in Computer Science.
+
+Skills: Python, Selenium, PyTest, automation scripting, API testing, REST APIs, SQL, Git, and debugging.
+
+Projects:
+- Developed Python scripts to automate repetitive file management tasks.
+- Created automated test cases using Selenium.
+- Used PyTest to execute and organize test cases.
+- Performed basic API testing and verified responses.
+- Used Git to manage project code.
+
+Experience: Academic automation projects only. No professional automation engineering experience.","Python Automation Engineer
+
+Responsibilities:
+- Develop Python scripts to automate repetitive tasks.
+- Build and maintain automated testing frameworks.
+- Create and execute test cases using Selenium and PyTest.
+- Perform API testing and validate application responses.
+- Identify bugs and troubleshoot automation failures.
+- Maintain automation scripts using Git.
+
+Requirements:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- Strong Python programming skills.
+- Knowledge of Selenium and PyTest.
+- Understanding of API testing and REST APIs.
+- Familiarity with SQL and Git.
+- At least 1 year of professional automation engineering experience.",0.9,"The candidate has a relevant BTech degree and demonstrates Python, Selenium, PyTest, automation scripting, API testing, REST APIs, SQL, and Git through academic projects. The candidate meets most technical requirements, but the resume does not demonstrate the required one year of professional automation engineering experience.",Strong automation and Python skills demonstrated through academic projects. Professional automation engineering experience is not evidenced.
+EVAL-016,"Network Administrator
+
+Education: Bachelor of Science in Computer Science.
+
+Skills: Computer networking, TCP/IP, DNS, DHCP, Linux, Windows Server, network configuration, troubleshooting, firewall basics, and network security.
+
+Projects:
+- Configured a small computer network using routers and switches in an academic lab.
+- Practiced IP addressing and subnetting.
+- Configured basic DHCP and DNS services.
+- Monitored network connectivity and troubleshot common issues.
+
+Experience: Academic networking laboratory work only. No professional network administration experience.","Network Administrator
+
+Responsibilities:
+- Configure and maintain computer networks.
+- Monitor network performance and troubleshoot connectivity issues.
+- Manage routers, switches, firewalls, and network devices.
+- Maintain DNS, DHCP, and IP addressing configurations.
+- Implement basic network security measures.
+- Document network configurations and resolve technical issues.
+
+Requirements:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- Strong understanding of TCP/IP and networking concepts.
+- Knowledge of DNS, DHCP, and subnetting.
+- Familiarity with Linux and Windows Server.
+- Understanding of network security and firewall configuration.
+- At least 1 year of professional network administration experience.",0.85,"The candidate has a relevant bachelor's degree and demonstrates computer networking, TCP/IP, DNS, DHCP, Linux, Windows Server, IP addressing, subnetting, and network troubleshooting through academic laboratory work. Most technical requirements are supported, but the resume does not demonstrate the required one year of professional network administration experience.",Strong foundational networking knowledge demonstrated through academic laboratory work. Professional network administration experience is not evidenced.
+EVAL-017,"Technical Content Writer
+
+Education: Bachelor of Arts in English Literature.
+
+Skills: Technical writing, documentation, research, editing, proofreading, Markdown, Microsoft Word, communication, and content organization.
+
+Projects:
+- Prepared technical documentation for a student software project.
+- Wrote user guides explaining application features and workflows.
+- Researched technical topics and converted findings into clear explanations.
+- Edited and proofread academic reports.
+
+Experience: Academic writing projects only. No professional technical writing experience.","Technical Content Writer
+
+Responsibilities:
+- Write clear technical articles, user guides, and product documentation.
+- Research technical topics and explain complex concepts simply.
+- Edit and proofread technical content for accuracy and clarity.
+- Maintain documentation for software products and processes.
+- Collaborate with developers and subject matter experts.
+
+Requirements:
+- Bachelor's degree in English, Journalism, Communication, or a related field.
+- Strong written English and research skills.
+- Knowledge of technical documentation and content organization.
+- Familiarity with Markdown and Microsoft Word.
+- Ability to understand and explain technical concepts.
+- At least 1 year of professional technical writing experience.",0.85,"The candidate has a relevant English Literature degree and demonstrates technical writing, research, documentation, editing, and proofreading skills through academic projects. However, the required 1 year of professional technical writing experience is not demonstrated.",Strong academic writing and documentation skills; professional technical writing experience is not evidenced.
+EVAL-018,"Electrical Engineer
+
+Education: Bachelor of Technology in Electrical Engineering.
+
+Skills: Electrical circuit analysis, power systems, electrical machines, MATLAB, Simulink, PLC basics, troubleshooting, electrical safety, and technical documentation.
+
+Projects:
+- Designed and simulated an electrical circuit using MATLAB and Simulink.
+- Studied power system performance and basic fault analysis.
+- Completed laboratory work involving electrical machines and circuit measurements.
+- Prepared technical reports documenting project results.
+
+Experience: Academic projects and laboratory work only. No professional electrical engineering experience.","Electrical Engineer
+
+Responsibilities:
+- Design, analyze, and maintain electrical systems and equipment.
+- Assist with power system operations and electrical circuit testing.
+- Identify faults and troubleshoot electrical equipment.
+- Use engineering software for simulations and technical analysis.
+- Follow electrical safety standards and prepare technical reports.
+
+Requirements:
+- Bachelor's degree in Electrical Engineering.
+- Knowledge of electrical circuits, power systems, and electrical machines.
+- Familiarity with MATLAB or Simulink.
+- Understanding of electrical safety and troubleshooting.
+- Ability to read technical drawings and prepare documentation.
+- At least 2 years of professional electrical engineering experience.",0.75,"The candidate has a relevant Electrical Engineering degree and demonstrates knowledge of electrical circuits, power systems, electrical machines, MATLAB, and Simulink through academic projects and laboratory work. However, the required 2 years of professional electrical engineering experience is not demonstrated.",Relevant electrical engineering education and practical academic work; professional industry experience is not evidenced.
+EVAL-019,"Graphic Designer
+
+Education: Bachelor of Fine Arts in Applied Arts.
+
+Skills: Adobe Photoshop, Adobe Illustrator, Canva, typography, color theory, layout design, branding, image editing, visual communication, and creativity.
+
+Projects:
+- Designed social media graphics and promotional posters for college events.
+- Created a brand identity concept, including a logo and color palette.
+- Developed brochures and digital banners using Adobe Illustrator and Photoshop.
+- Prepared design mockups based on project requirements.
+
+Experience: Academic and freelance practice projects only. No full-time professional graphic design experience.","Graphic Designer
+
+Responsibilities:
+- Create visual designs for digital and print media.
+- Develop logos, brochures, banners, and social media graphics.
+- Use typography, colors, and layouts to communicate ideas effectively.
+- Edit images and prepare designs according to project requirements.
+- Collaborate with marketing teams and clients to understand design needs.
+
+Requirements:
+- Bachelor's degree in Graphic Design, Fine Arts, or a related field.
+- Proficiency in Adobe Photoshop and Adobe Illustrator.
+- Knowledge of typography, color theory, and layout design.
+- Strong creativity and visual communication skills.
+- Ability to manage multiple design projects and meet deadlines.
+- At least 1 year of professional graphic design experience.",0.85,"The candidate has a relevant Fine Arts degree and demonstrates strong design skills through academic and practice projects. Photoshop, Illustrator, typography, color theory, branding, and layout design align well with the job requirements. However, the required 1 year of professional graphic design experience is not demonstrated.",Strong design skills and relevant project work; professional graphic design experience is not evidenced.
+EVAL-020,"Financial Analyst
+
+Education: Bachelor of Commerce in Finance.
+
+Skills: Financial analysis, financial modeling, accounting, budgeting, forecasting, Microsoft Excel, financial reporting, variance analysis, data interpretation, and attention to detail.
+
+Projects:
+- Prepared a financial analysis report using sample company data.
+- Created an Excel-based budget and expense tracking model.
+- Analyzed revenue, expenses, and profit margins for an academic case study.
+- Compared budgeted figures with actual figures and identified variances.
+
+Experience: Academic finance projects only. No professional financial analyst experience.","Financial Analyst
+
+Responsibilities:
+- Analyze financial data, revenue, expenses, and business performance.
+- Prepare financial reports, budgets, and forecasts.
+- Build and maintain financial models using Microsoft Excel.
+- Perform variance analysis and identify financial trends.
+- Support business decisions through accurate financial insights.
+
+Requirements:
+- Bachelor's degree in Finance, Accounting, Commerce, or a related field.
+- Strong knowledge of financial analysis and accounting principles.
+- Proficiency in Microsoft Excel and financial modeling.
+- Understanding of budgeting, forecasting, and variance analysis.
+- Strong analytical and numerical skills.
+- At least 2 years of professional financial analysis experience.",0.75,"The candidate has a relevant Commerce degree and demonstrates financial analysis, accounting, budgeting, forecasting, Excel, and variance analysis skills through academic projects. However, the required 2 years of professional financial analysis experience is not demonstrated.",Relevant finance education and academic financial modeling experience; professional financial analyst experience is not evidenced.
+EVAL-021,"Digital Product Manager
+
+Education: Bachelor of Business Administration in Management.
+
+Skills: Product management, Agile methodology, Scrum, product roadmapping, market research, requirements gathering, stakeholder communication, Jira, user stories, prioritization, and data analysis.
+
+Projects:
+- Created a product roadmap for a hypothetical mobile application.
+- Prepared user stories and acceptance criteria for application features.
+- Conducted basic market and competitor research.
+- Used Jira to organize project tasks and track progress during a college project.
+
+Experience: Academic project coordination only. No professional product management experience.","Digital Product Manager
+
+Responsibilities:
+- Define product strategy, goals, and development roadmaps.
+- Gather requirements and translate business needs into user stories.
+- Coordinate with engineering, design, and marketing teams.
+- Prioritize product features based on customer needs and business value.
+- Track product progress using Agile and Scrum practices.
+- Analyze product performance and communicate updates to stakeholders.
+
+Requirements:
+- Bachelor's degree in Business, Management, Computer Science, or a related field.
+- Knowledge of product management and Agile methodologies.
+- Experience with roadmapping, requirements gathering, and prioritization.
+- Familiarity with Jira and product analytics.
+- Strong communication and stakeholder management skills.
+- At least 2 years of professional product management experience.",0.65,"The candidate has a relevant Business Administration degree and demonstrates basic product management knowledge through academic projects. Roadmapping, user stories, market research, Jira, and task coordination align with the role. However, professional experience managing digital products and the required 2 years of experience are not demonstrated.",Basic product management knowledge through academic projects; professional product ownership and cross-functional team experience are not evidenced.
+EVAL-022,"Data Scientist
+
+Education: Bachelor of Technology in Computer Science.
+
+Skills: Python, SQL, statistics, machine learning, Pandas, NumPy, Scikit-learn, data preprocessing, feature engineering, model evaluation, data visualization, and exploratory data analysis.
+
+Projects:
+- Built a machine learning classification model using Scikit-learn.
+- Cleaned and preprocessed datasets using Pandas and NumPy.
+- Performed exploratory data analysis and visualized patterns in data.
+- Evaluated model performance using accuracy, precision, recall, and F1-score.
+
+Experience: Academic machine learning projects only. No professional data science experience.","Data Scientist
+
+Responsibilities:
+- Collect, clean, and analyze structured and unstructured datasets.
+- Develop and evaluate machine learning models.
+- Apply statistical methods to identify patterns and trends.
+- Perform feature engineering and data preprocessing.
+- Create visualizations and communicate analytical findings.
+- Collaborate with teams to solve business problems using data.
+
+Requirements:
+- Bachelor's or Master's degree in Computer Science, Data Science, Statistics, or a related field.
+- Strong programming skills in Python and SQL.
+- Knowledge of statistics and machine learning algorithms.
+- Experience with Pandas, NumPy, and Scikit-learn.
+- Understanding of model evaluation and data visualization.
+- At least 2 years of professional data science experience.",0.85,"The candidate has a relevant Computer Science degree and demonstrates strong alignment with Python, SQL, statistics, machine learning, Pandas, NumPy, and Scikit-learn through academic projects. Data preprocessing, feature engineering, model evaluation, and visualization are also covered. However, the required 2 years of professional data science experience is not demonstrated.",Strong technical and academic project alignment; professional data science experience is not evidenced.
+EVAL-023,"Full Stack Developer
+
+Education: Bachelor of Technology in Computer Science.
+
+Skills: Python, JavaScript, HTML, CSS, React, Node.js, Express.js, MongoDB, SQL, REST APIs, Git, debugging, and responsive web development.
+
+Projects:
+- Developed a full-stack task management application using React and Node.js.
+- Created REST APIs using Express.js and connected them to MongoDB.
+- Built responsive user interfaces using HTML, CSS, and JavaScript.
+- Used Git for version control and tested application functionality.
+
+Experience: Academic and personal projects only. No professional full-stack development experience.","Full Stack Developer
+
+Responsibilities:
+- Develop and maintain frontend and backend components of web applications.
+- Build responsive user interfaces using React, HTML, CSS, and JavaScript.
+- Design and integrate REST APIs using Node.js and Express.js.
+- Manage databases using MongoDB or SQL.
+- Debug applications, fix issues, and improve performance.
+- Collaborate with developers and designers throughout the development process.
+
+Requirements:
+- Bachelor's degree in Computer Science, Information Technology, or a related field.
+- Strong knowledge of HTML, CSS, and JavaScript.
+- Experience with React, Node.js, and Express.js.
+- Understanding of REST APIs and database management.
+- Familiarity with Git and debugging.
+- At least 1 year of professional full-stack development experience.",0.95,"The candidate demonstrates a strong match with the required technical skills, including React, Node.js, Express.js, MongoDB, SQL, REST APIs, HTML, CSS, JavaScript, and Git. The degree and full-stack academic projects also align well with the role. However, the required 1 year of professional full-stack development experience is not demonstrated.",Strong full-stack development skills demonstrated through projects; professional industry experience is not evidenced.
+EVAL-024,"Machine Learning Engineer
+
+Education: Master of Computer Applications (MCA).
+
+Skills: Python, machine learning, deep learning, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, neural networks, model deployment, data preprocessing, feature engineering, and Git.
+
+Projects:
+- Developed a machine learning model for predicting customer behavior.
+- Built a neural network using TensorFlow for an academic classification project.
+- Applied data preprocessing and feature engineering techniques.
+- Evaluated models using accuracy, precision, recall, and F1-score.
+- Used Flask to create a basic interface for model predictions.
+
+Experience: Academic machine learning projects only. No professional machine learning engineering experience.","Machine Learning Engineer
+
+Responsibilities:
+- Design, develop, and deploy machine learning models.
+- Prepare datasets and perform data preprocessing and feature engineering.
+- Build and optimize machine learning and deep learning algorithms.
+- Evaluate model performance using appropriate metrics.
+- Work with Python and ML frameworks to develop intelligent applications.
+- Collaborate with engineering teams to integrate models into applications.
+
+Requirements:
+- Master's degree in Computer Science, Data Science, Artificial Intelligence, or a related field.
+- Strong programming skills in Python.
+- Knowledge of machine learning and deep learning concepts.
+- Experience with TensorFlow, PyTorch, or Scikit-learn.
+- Understanding of neural networks, model evaluation, and deployment.
+- Familiarity with Git and data processing libraries such as Pandas and NumPy.
+- At least 2 years of professional machine learning engineering experience.",0.95,"The candidate has a relevant MCA degree and demonstrates strong alignment with Python, machine learning, deep learning, TensorFlow, PyTorch, Scikit-learn, and model evaluation through academic projects. Model development, neural networks, preprocessing, feature engineering, and basic deployment are also demonstrated. However, the required 2 years of professional machine learning engineering experience is not evidenced.",Strong technical skills and relevant academic ML projects; professional machine learning engineering experience is not evidenced.
+EVAL-025,"DevOps Engineer
+
+Education: Bachelor of Technology in Information Technology.
+
+Skills: Linux, Git, GitHub, Docker, Kubernetes basics, Jenkins, CI/CD pipelines, AWS, shell scripting, Python, networking, and system administration.
+
+Projects:
+- Created a basic CI/CD pipeline using Jenkins and GitHub.
+- Containerized a sample web application using Docker.
+- Deployed a test application on an AWS EC2 instance.
+- Used Linux commands and shell scripts for basic system administration tasks.
+- Documented deployment steps and troubleshooting procedures.
+
+Experience: Academic and personal projects only. No professional DevOps engineering experience.","DevOps Engineer
+
+Responsibilities:
+- Build and maintain CI/CD pipelines for software development.
+- Manage application containers using Docker and Kubernetes.
+- Deploy and monitor applications on cloud platforms such as AWS.
+- Automate infrastructure and routine tasks using scripts.
+- Troubleshoot deployment, server, and system issues.
+- Maintain version control and support development teams.
+
+Requirements:
+- Bachelor's degree in Computer Science, Information Technology, or a related field.
+- Strong knowledge of Linux and networking.
+- Experience with Git, Docker, and CI/CD tools such as Jenkins.
+- Familiarity with AWS or other cloud platforms.
+- Basic knowledge of Kubernetes and shell scripting.
+- Understanding of Python or other scripting languages.
+- At least 2 years of professional DevOps engineering experience.",0.85,"The candidate has a relevant Information Technology degree and demonstrates knowledge of Linux, Git, Docker, Jenkins, CI/CD pipelines, AWS, and shell scripting through academic and personal projects. However, Kubernetes experience is basic, and the required 2 years of professional DevOps engineering experience is not demonstrated.",Good foundational DevOps knowledge demonstrated through projects; professional DevOps industry experience is not evidenced.
