@@ -1,169 +1,203 @@
 # NexaMatch
 ### AI-Based Resume and Job Description Matching Platform
 
-NexaMatch is an AI-powered web application that analyzes a candidate's resume against a job description. It uses Natural Language Processing (NLP), semantic similarity, and skill matching techniques to help users understand how closely their resume aligns with a target role.
+NexaMatch is an AI-powered resume analysis and job-matching platform developed using Python and Streamlit. It analyzes resumes against job descriptions, identifies relevant skills, evaluates textual similarity, and helps users discover relevant job opportunities.
 
-The application provides similarity scores, identifies matching and missing skills, and generates a downloadable analysis report.
+The project combines Natural Language Processing (NLP), machine learning techniques, and job-search integration to make resume evaluation more informative.
 
-## Problem Statement
+## 1. Key Features
 
-Candidates may find it difficult to determine whether their resumes align with the skills and requirements mentioned in job descriptions. Manually comparing resumes with job requirements can be time-consuming and may overlook important skills.
+- **Resume Upload:** Upload resumes in PDF format.
+- **Job Description Matching:** Compare a resume with a given job description.
+- **TF-IDF Similarity:** Measure textual similarity using TF-IDF and cosine similarity.
+- **Semantic Similarity:** Use Sentence Transformers to understand contextual similarity between resumes and job descriptions.
+- **Skill Analysis:** Identify matched and missing skills using a predefined skill dictionary and aliases.
+- **Qualification Analysis:** Examine education and qualification evidence.
+- **Experience Analysis:** Identify relevant experience requirements and evidence.
+- **Job Recommendations:** Search for relevant job opportunities using JobSpy through an MCP integration.
+- **Downloadable Reports:** Generate and download resume analysis reports.
 
-NexaMatch aims to simplify this process by providing an automated resume and job description comparison system.
-
-## Objectives
-
-- Automate resume text extraction from PDF files.
-- Compare resume content with job descriptions.
-- Calculate semantic and text-based similarity scores.
-- Identify matching and missing skills.
-- Display the analysis through an interactive web interface.
-- Generate a downloadable report of the results.
-
-## Features
-
-- **PDF Resume Upload:** Upload a resume in PDF format for analysis.
-- **Job Description Analysis:** Enter the target job description.
-- **Semantic Similarity:** Compare the contextual meaning of resume and job description text.
-- **TF-IDF Similarity:** Measure text similarity using TF-IDF vectorization and cosine similarity.
-- **Skill Matching:** Identify recognized skills that appear in both the resume and job description.
-- **Missing Skill Identification:** Highlight recognized job-related skills that were not detected in the resume.
-- **Visual Results:** View similarity scores and skill coverage through the web interface.
-- **Downloadable Report:** Export the analysis results as a text report.
-
-## Technology Stack
+## 2. Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core application logic |
-| Streamlit | Web application interface |
+| Python | Core programming language |
+| Streamlit | User interface |
 | PyMuPDF | PDF text extraction |
-| Sentence Transformers | Semantic text representation |
-| all-MiniLM-L6-v2 | Pre-trained model for semantic similarity |
-| Scikit-learn | TF-IDF vectorization and cosine similarity |
-| Pandas | Data handling where required |
-| NumPy | Numerical operations where required |
+| Scikit-learn | TF-IDF and cosine similarity |
+| Sentence Transformers | Semantic similarity |
+| all-MiniLM-L6-v2 | Pre-trained sentence embedding model |
+| Pandas and NumPy | Data processing |
+| JobSpy | Job listing discovery |
+| MCP | Communication with the job-search integration |
 
-## How It Works
+## 3. System Workflow
 
-1. The user uploads a resume in PDF format.
-2. The application extracts text from the resume using PyMuPDF.
-3. The user provides a job description.
-4. The text is processed for comparison.
-5. TF-IDF and cosine similarity are used to calculate text-based similarity.
-6. A Sentence Transformers model generates embeddings to calculate semantic similarity.
-7. A predefined skill vocabulary and alias-matching rules identify matching and missing skills.
-8. The application calculates skill coverage and displays the results.
-9. The user can download a report containing the analysis.
+1. User uploads a resume.
+2. The system extracts text from the uploaded document.
+3. The extracted text undergoes preprocessing.
+4. The user provides a job description.
+5. TF-IDF and semantic similarity techniques compare the two documents.
+6. The system identifies matched and missing skills.
+7. Education and experience evidence are analyzed.
+8. Relevant job opportunities can be searched using resume-derived search terms.
+9. Results are displayed through the Streamlit interface.
+10. The user can download the analysis report.
 
-## System Workflow
+## 4. Project Architecture
 
-Resume PDF + Job Description  
-↓  
-Resume Text Extraction  
-↓  
-Text Processing and Skill Detection  
-↓  
-TF-IDF Similarity + Semantic Similarity  
-↓  
-Skill Matching and Coverage Calculation  
-↓  
-Results Dashboard  
-↓  
-Downloadable Analysis Report
+The major components are:
 
-## Installation and Setup
+- **User Interface:** Handles resume uploads, job description input, and result presentation.
+- **Document Processing:** Extracts and prepares resume text.
+- **Similarity Analysis:** Calculates textual and semantic similarity.
+- **Skill Analysis:** Compares recognized skills against job requirements.
+- **Qualification and Experience Analysis:** Examines relevant evidence in the resume.
+- **Job Discovery:** Retrieves relevant job listings through the JobSpy MCP integration.
+- **Report Generation:** Produces downloadable analysis reports.
+
+## 5. Installation and Setup
 
 ### Prerequisites
 
-- Python installed on your system
-- Visual Studio Code or another code editor
-- Internet connection for the initial download of the semantic model, if it is not already cached
+- Python 3.13
+- Git
+- Visual Studio Code (recommended)
+- Internet connection for downloading dependencies and accessing the semantic model and job-search integration.
 
-### 1. Clone the repository
+### Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd AI-Resume-Job-Matcher
+git clone https://github.com/joshikomal9720-wq/NexaMatch.git
+cd NexaMatch
 ```
 
-Replace the placeholder with your actual GitHub repository URL.
-
-Alternatively, download the project and open its folder in VS Code.
-
-### 2. Create a virtual environment
+### Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the virtual environment
+### Activate the Environment
 
-On Windows Command Prompt:
+Windows PowerShell:
 
-```bat
-.venv\Scripts\activate.bat
+```powershell
+.\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+### Install Dependencies
 
 ```bash
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-### 5. Run the application
+### Run the Application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-Open the local URL displayed in the terminal to access NexaMatch.
+The application will open in your browser.
 
-If you use the virtual environment's Python executable directly, you can also run:
+**Note:** The JobSpy MCP integration may require its configured MCP runtime and dependencies to be available separately.
 
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
+## 6. Fine-Tuning Experiment and Model Evaluation
+
+A fine-tuning experiment was conducted to explore whether adapting the pre-trained Sentence Transformer model could improve resume–job description matching.
+
+### Experimental Setup
+
+- Base model: all-MiniLM-L6-v2
+- Dataset: 100 synthetic resume–job description pairs
+- Training-validation split: 80:20
+- Epochs: 1
+- Learning rate: 0.00001
+- Maximum sequence length: 128
+- Training environment: CPU with limited memory resources
+
+The experiment was designed to test the training pipeline under available hardware constraints.
+
+### Model Comparison
+
+| Evaluation Metric | Original Model | Experimental Model |
+|---|---:|---:|
+| Mean Absolute Error (MAE) | 0.0772 | 0.0908 |
+| Spearman Correlation | 0.2548 | 0.3610 |
+
+The experimental model achieved a higher Spearman correlation but a higher MAE. The original model also performed better on 17 of the 25 evaluation pairs.
+
+Therefore, the original all-MiniLM-L6-v2 model was retained in the final application.
+
+**Experiment limitation:** The dataset consisted of synthetic examples rather than a sufficiently large, real-world labeled recruitment dataset. The results should not be interpreted as evidence of real-world model performance.
+
+## 7. Project Structure
+
+```text
+NexaMatch/
+│
+├── docs/
+│   ├── architecture.md
+│   └── testing.md
+│
+├── training/
+│   ├── README.txt
+│   ├── synthetic_resume_job_pairs.csv
+│   └── train_low_memory.py
+│
+├── app.py
+├── compare_models.py
+├── model_comparison_results.csv
+├── NexaMatch_evaluation.csv
+├── requirements.txt
+├── run_nexamatch.bat
+├── test_jobspy.py
+├── .gitignore
+└── README.md
 ```
 
-## Output
+The experimental model checkpoint is not included in the repository.
 
-The application displays:
+## 8. Testing
 
-- Semantic similarity score
-- TF-IDF similarity score
-- Required skill coverage
-- Matching skills
-- Missing skills
-- Downloadable analysis report
+The project was tested for its major application workflows, including:
 
-## Limitations
+- Resume upload and text extraction.
+- Job description input.
+- Similarity analysis.
+- Skill comparison.
+- Qualification and experience analysis.
+- Job-search integration.
+- Report generation.
 
-- Skill detection depends on the predefined skill vocabulary and matching rules.
-- Results may vary depending on resume formatting, extracted text quality, and job description wording.
-- Similarity scores indicate textual or semantic alignment, not the probability of getting hired.
-- The system does not replace human judgment in recruitment.
-- The current implementation does not provide a validated prediction of candidate suitability.
+The project owner confirmed that the application was working without errors after testing.
 
-## Future Scope
+## 9. Limitations
 
-- Support for additional resume formats.
-- Improved skill extraction using advanced NLP techniques.
-- Better recognition of related skills and technical concepts.
-- Resume improvement suggestions based on missing job requirements.
-- Comparison of multiple job descriptions.
-- Candidate ranking for recruiter workflows.
-- Database integration and user authentication, if required in future versions.
+- The fine-tuning experiment used a small synthetic dataset.
+- Model evaluation does not establish real-world recruitment accuracy.
+- Skill recognition depends on the available skill dictionary and aliases.
+- Education and experience evidence may require manual interpretation.
+- Job availability and search results depend on the external job-search integration.
+- Similarity scores should not be interpreted as guaranteed hiring probabilities.
 
-## Academic Project
+## 10. Future Enhancements
 
-**Project Title:** AI-Based Resume and Job Description Matching Platform
+- Evaluate the model using a larger, real-world, appropriately anonymized dataset.
+- Improve skill extraction and recognition.
+- Expand job-search sources and filtering.
+- Improve model calibration and evaluation.
+- Add more detailed analytics and reporting.
+- Explore further optimization for low-resource hardware.
 
-**Application Name:** NexaMatch
+## 11. Project Information
 
-**Project Domain:** Artificial Intelligence, Natural Language Processing, and Data Science
+**Project Name:** NexaMatch  
+**Project Type:** MCA Major Project  
+**Domain:** Artificial Intelligence, Machine Learning, and Natural Language Processing  
+**Primary Language:** Python  
+**Interface:** Streamlit  
 
-**Project Type:** MCA Minor Project
 
----
 
-*Note: NexaMatch is intended to support resume analysis and career preparation. Its scores should not be interpreted as hiring probabilities or definitive measures of candidate quality.*
+*Developed as an academic project to explore AI-based resume analysis and job description matching.*
